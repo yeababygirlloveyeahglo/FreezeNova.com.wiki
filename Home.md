@@ -1,0 +1,1 @@
+Welcome to the FreezeNova.com wiki! I will be your trainer, so feel free to ask if you need any help. We'll be discussing how FreezeNova has been improved since its release.
